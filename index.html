@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>มีอะไรจะบอก</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    </head>
+  <body>
+    <div id="loader">
+      <div class="heart-loader"></div>
+      <p class="loading-text">Loading....</p>
+    </div>
+
+    <div id="content" class="content-container">
+      <p id="messageText" class="text-center text-2xl text-white font-bold mb-4"></p>
+      <img id="messageImage" src="" alt="Displayed Image" class="hidden mx-auto max-w-sm rounded-lg shadow-lg mb-8" style="max-height: 400px; object-fit: cover;">
+      
+      <div class="text-center mt-8">
+        <button id="finalButton" class="hidden bg-pink-500 text-white font-bold py-2 px-4 rounded-full hover:bg-pink-700 transition duration-300">
+          ลองกดดูสิ!
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
